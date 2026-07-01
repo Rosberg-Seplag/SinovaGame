@@ -1,0 +1,24 @@
+{
+  "id": "validacao",
+  "titulo": "PLACEHOLDER — Hora de validar e implementar",
+  "descricao": "Segundo contexto de exemplo. Uma das escolhas encerra a run (proximoContextoId = \"FIM\").",
+  "categoria": "implementacao",
+  "opcoes": [
+    {
+      "id": "validacao-piloto",
+      "texto": "Rodar um piloto controlado antes de escalar",
+      "custoCapacidade": 30,
+      "risco": 0.15,
+      "efeitos": { "capacidade": 0, "flags": { "pilotou": true } },
+      "proximoContextoId": "FIM"
+    },
+    {
+      "id": "validacao-full",
+      "texto": "Implementar direto em produção e torcer",
+      "custoCapacidade": 10,
+      "risco": 0.6,
+      "efeitos": { "capacidade": 0 },
+      "proximoContextoId": "FIM"
+    }
+  ]
+}

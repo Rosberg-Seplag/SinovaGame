@@ -1,0 +1,24 @@
+{
+  "id": "inicio",
+  "titulo": "PLACEHOLDER — Um problema chega até você",
+  "descricao": "Contexto de exemplo apenas para validar o loop ponta-a-ponta. Substituir pelo conteúdo real dos 8–12 contextos.",
+  "categoria": "descoberta",
+  "opcoes": [
+    {
+      "id": "inicio-investigar",
+      "texto": "Investigar a fundo antes de agir (gasta mais, aprende mais)",
+      "custoCapacidade": 25,
+      "risco": 0.1,
+      "efeitos": { "capacidade": 0, "flags": { "investigou": true } },
+      "proximoContextoId": "validacao"
+    },
+    {
+      "id": "inicio-chutar",
+      "texto": "Seguir no instinto e economizar Capacidade",
+      "custoCapacidade": 5,
+      "risco": 0.5,
+      "efeitos": { "capacidade": 0 },
+      "proximoContextoId": "validacao"
+    }
+  ]
+}
